@@ -25,7 +25,7 @@ Saha's primary research focuses on AI alignment through Reinforcement Learning w
 <h2 style="color:SteelBlue;" vspace="-60px;"><a id="tutorial">Tutorials:</a></h2>
 <hr style="height:1px;border-width:0;color:black;background-color:black"> 
 <dl style="margin:0px;margin-bottom:0">   
-     <dt><span style="color:DarkBlue">RL Blueprint for Reliable Agentic-AI </span> <a href="https://sites.google.com/view/neurips26-tutorial-rl-for-agen">[Tutorial Website]</a> </dt>
+     <dt><span style="color:DarkBlue">RL Blueprint for Reliable Agentic-AI </span> <a href="https://rl-for-agentic-ai.github.io/" LINK="red">[Tutorial website]</a> | <a href="https://neurips.cc/virtual/2026/loc/sydney/137743" LINK="red">[NeurIPS website]</a> </dt>
      <dd>With <a href="https://arunv3rma.github.io/" LINK="red"> Arun Verma</a> and <a href="https://scholar.google.com/citations?user=i2a1LUMAAAAJ&hl=en" LINK="red">Djallel Bouneffouf</a></dd>
      <dd>40th Conference on Neural Information Processing Systems (NeurIPS), Sydney. Dec 9th, 2026.</dd>
      <dt><span style="color:DarkBlue">Do you Prefer Learning with Preferences? </span> <a href="https://sites.google.com/view/pref-learning-tutorial-neurips/home">[Tutorial Website]</a> <a href="https://neurips.cc/virtual/2023/tutorial/73950">[NeurIPS Website]</a></dt>
