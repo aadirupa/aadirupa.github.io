@@ -41,7 +41,7 @@ a:active {
 
 <ol>  
 
-<li> - Dec: Giving a tutorial with <a href="https://arunv3rma.github.io/" LINK="red"> Arun </a> and <a href="https://scholar.google.com/citations?user=i2a1LUMAAAAJ&hl=en" LINK="red"> Djallel </a> on 'RL Blueprint for Reliable Agentic-AI' at <a href="https://nips.cc/" LINK="red">NeurIPS'26</a>, Sydney, Australia. (Includes a panel discussion with Robert Busa-Fekete, Akshay Krishnamurthy, Branislav Kveton, John Langford, Paul Liang and Armando Solar-Lezama) <a href="https://sites.google.com/view/neurips26-tutorial-rl-for-agen" LINK="red">[Tutorial website]</a></li>
+<li> - Dec: Giving a tutorial with <a href="https://arunv3rma.github.io/" LINK="red"> Arun </a> and <a href="https://scholar.google.com/citations?user=i2a1LUMAAAAJ&hl=en" LINK="red"> Djallel </a> on 'RL Blueprint for Reliable Agentic-AI' at <a href="https://nips.cc/" LINK="red">NeurIPS'26</a>, Sydney, Australia. (Includes a panel discussion with Jean Kossaifi, Branislav Kveton, John Langford, and Irina Rish) <a href="https://rl-for-agentic-ai.github.io/" LINK="red">[Tutorial website]</a> | <a href="https://neurips.cc/virtual/2026/loc/sydney/137743" LINK="red">[NeurIPS website]</a> </li>
 
 <li> - Dec: <a href="https://events.cmu.edu/ai-sdm/event/33693-ai-sdm-seminar-series-aadirupa-saha" LINK="red">Invited talk</a> at <a href="https://www.cmu.edu/ai-sdm/seminars/index.html" LINK="red">AI-SDM Seminar Series Speaker</a>, Dec 2-3, CMU, Pittsburgh.</li>
 
